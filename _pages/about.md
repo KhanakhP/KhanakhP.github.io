@@ -44,8 +44,22 @@ My toolkit includes PyTorch, TensorFlow, OpenCV, and an unhealthy amount of Stac
 - CNNs & Computer Vision - Object detection, tracking, and terrain classification
 - RNNs & Sequential Models - Because time-series data doesn't wait for anyone
 - Transfer Learning - Standing on the shoulders of very expensive GPU hours
+- Fine-tuning & LLM Inference - GPU optimization, parameter tuning, and latency reduction
+- Model Optimization & ONNX Export - Preparing deep learning models for efficient production inference
 
 **Key Projects:** GPT implementation from scratch, CNN-based terrain detection for robotics
+
+---
+
+#### **LLM, RAG & Conversational Voice AI**
+*"Teaching AI to retrieve facts, call tools, and hold real-time conversations"*
+
+- Retrieval-Augmented Generation (RAG) - Semantic chunking, embeddings, and contextual retrieval
+- Vector Databases - Indexing and retrieval pipelines using Qdrant and FAISS
+- AI Agents & Prompt Design - Prompt engineering, tool calling, and context-aware AI agents
+- Conversational & Voice AI - Real-time voice agents, barge-in handling, voice cloning, and conversational commerce
+
+**Key Systems:** Knowledge Base RAG (Qdrant), OnDial AI Calling Agents, Convexa AI E-commerce Sales Agent
 
 ---
 
@@ -53,8 +67,9 @@ My toolkit includes PyTorch, TensorFlow, OpenCV, and an unhealthy amount of Stac
 *"Teaching machines to see better than I do before my morning coffee"*
 
 - Object Detection & Tracking (YOLO, CamShift, MeanShift)
-- Real-Time Video Processing
-- ArUco Marker Detection & Optical Flow
+- Real-Time Video Processing & Inference
+- ArUco Marker Detection & Optical Flow (Farneback)
+- OCR & Document Understanding (Automated text extraction and answer-sheet evaluation)
 - Image Preprocessing & Augmentation
 - Edge Deployment (ONNX conversion, latency optimization)
 
@@ -65,6 +80,7 @@ My toolkit includes PyTorch, TensorFlow, OpenCV, and an unhealthy amount of Stac
 #### **Machine Learning Fundamentals**
 *"The classics never go out of style"*
 
+- Supervised Learning & Classification
 - Regression Models (Linear, Logistic)
 - Tree-Based Methods (Decision Trees, Random Forest)
 - Feature Engineering & Selection
@@ -75,12 +91,24 @@ My toolkit includes PyTorch, TensorFlow, OpenCV, and an unhealthy amount of Stac
 
 ---
 
+#### **Robotics & UAV Systems**
+*"Where software meets hardware in the real world"*
+
+- Drone Assembly & Disassembly
+- Flight Controller Calibration & Sensor Calibration
+- QGroundControl Mission & Telemetry Integration
+
+---
+
 #### **Frameworks & Libraries**
 *"The tools that make the magic happen"*
 
+**Programming Languages:** Python, SQL
 **Deep Learning:** PyTorch (preferred), TensorFlow, Keras, Hugging Face Transformers
+**LLM & Vector Databases:** LangChain, FAISS, Qdrant
 **Computer Vision:** OpenCV
 **Data Science:** Pandas, NumPy, Scikit-learn, Matplotlib
+**Backend & Databases:** FastAPI, MongoDB
 **Version Control:** Git, GitHub (because `git push --force` is not a solution)
 
 ---
