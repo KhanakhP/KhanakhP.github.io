@@ -22,8 +22,6 @@
       const links = document.querySelectorAll('.masthead__menu-item a');
       
       // Debug: log current path
-      console.log('Current page path:', currentPath);
-      
       links.forEach(function(link) {
         // Skip theme toggle
         if (link.closest('#theme-toggle')) return;
@@ -57,8 +55,6 @@
         const normalizedLink = normalizePath(linkPath);
         
         // Debug log
-        console.log('Comparing:', normalizedCurrent, '===', normalizedLink);
-        
         // Check exact match
         const isExactMatch = normalizedCurrent === normalizedLink;
         
@@ -67,13 +63,11 @@
           link.style.setProperty('pointer-events', 'none', 'important');
           link.style.setProperty('cursor', 'default', 'important');
           link.style.setProperty('opacity', '0.7', 'important');
-          console.log('✗ DISABLED:', href);
         } else {
           // Enable on non-match
           link.style.setProperty('pointer-events', 'auto', 'important');
           link.style.setProperty('cursor', 'pointer', 'important');
           link.style.setProperty('opacity', '1', 'important');
-          console.log('✓ ENABLED:', href);
         }
       });
     }

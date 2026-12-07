@@ -39,5 +39,7 @@ Web Scraping, Natural Language Processing, Sentiment Analysis, Predictive Modeli
 <nav style="margin-bottom: 30px; padding: 10px 0; ">
   <a href="/" style="color: #52adc8; text-decoration: none;">Home</a> 
   <span style="color: #999;"> / </span>
+  <a href="/experience/" style="color: #52adc8; text-decoration: none;">Experience</a>
+  <span style="color: #999;"> / </span>
   <span style="color: #666;">{{ page.title }}</span>
 </nav>

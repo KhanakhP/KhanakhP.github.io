@@ -5,7 +5,7 @@ type: "Intern"
 permalink: /experience/iit-mandi
 venue: "IIT Mandi, Drone Lab"
 start_date: 2025-09-01
-end_date: 2026-31-03
+end_date: 2026-03-31
 location: "Mandi, India"
 ---
 
